@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Blog — AI Hub Ghana';
+const description = 'Articles, ideas and updates from AI Hub Ghana.';
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  currentPage="blog"
+  mainClass="blog-main"
+>
+  <section class="page-shell blog-content" aria-labelledby="blog-title">
+    <p class="blog-eyebrow">AI HUB GHANA · BLOG</p>
+    <h1 id="blog-title">Ideas shaping AI in Ghana.</h1>
+    <p class="blog-intro">
+      Stories, perspectives and updates from the people building Ghana's AI future.
+    </p>
+
+    <div class="blog-empty">
+      <p class="blog-empty-label">Coming soon</p>
+      <h2>Our first articles are on the way.</h2>
+      <p>Check back soon for insights and updates from AI Hub Ghana.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .blog-main {
+    min-height: 62vh;
+  }
+
+  .blog-content {
+    padding-block: clamp(72px, 11vw, 150px);
+  }
+
+  .blog-eyebrow,
+  .blog-empty-label {
+    color: #2a7a5e;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .blog-content h1 {
+    max-width: 14ch;
+    margin-top: 20px;
+    font-size: clamp(42px, 7vw, 84px);
+    font-weight: 600;
+    letter-spacing: -0.06em;
+    line-height: 0.98;
+  }
+
+  .blog-intro {
+    max-width: 55ch;
+    margin-top: 24px;
+    color: #5a554c;
+    font-size: clamp(16px, 1.7vw, 20px);
+    line-height: 1.6;
+  }
+
+  .blog-empty {
+    max-width: 720px;
+    margin-top: clamp(56px, 9vw, 112px);
+    padding: clamp(26px, 5vw, 48px);
+    border: 1px solid #d8d8d2;
+    background: #eaeae6;
+  }
+
+  .blog-empty h2 {
+    margin-top: 14px;
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+  }
+
+  .blog-empty > p:last-child {
+    margin-top: 10px;
+    color: #5a554c;
+    line-height: 1.6;
+  }
+</style>
