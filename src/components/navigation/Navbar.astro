@@ -1,7 +1,7 @@
 ---
 // Navbar — V2: working-name logotype, event-focused nav links
 interface Props {
-  currentPage?: 'home' | 'get-involved' | 'not-found';
+  currentPage?: 'home' | 'get-involved' | 'blog' | 'not-found';
 }
 
 const { currentPage = 'home' } = Astro.props;
@@ -32,6 +32,7 @@ const contactHref  = isGetInvolved ? '#register' : '/get-involved#register';
     <nav class="desktop-nav" aria-label="Primary navigation">
       <a href={whyHref}>Who we are</a>
       <a href={workHref}>What we do</a>
+      <a href="/blog" class:list={{ active: currentPage === 'blog' }} aria-current={currentPage === 'blog' ? 'page' : undefined}>Blog</a>
       <a href={contactHref}>Contact us</a>
     </nav>
 
@@ -51,6 +52,7 @@ const contactHref  = isGetInvolved ? '#register' : '/get-involved#register';
   <nav class="mobile-nav" id="mobile-menu" hidden aria-label="Mobile navigation">
     <a href={whyHref}>Who we are</a>
     <a href={workHref}>What we do</a>
+    <a href="/blog" aria-current={currentPage === 'blog' ? 'page' : undefined}>Blog</a>
     <a href={registerHref}>Register for free</a>
     <a href={contactHref}>Contact us</a>
   </nav>

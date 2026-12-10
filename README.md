@@ -1,6 +1,6 @@
 # AI Hub Ghana — Website
 
-A two-page event and registration website for the **AI Hub Ghana Launch & Live AI Showcase at GABS 2026** in Accra.
+A website for the **AI Hub Ghana Launch & Live AI Showcase at GABS 2026** in Accra, with a blog for articles and updates.
 
 Built with **Astro 7** and **Tailwind CSS v4**, featuring an event-first UI and a serverless Google Sheets registration backend.
 
@@ -8,6 +8,7 @@ Built with **Astro 7** and **Tailwind CSS v4**, featuring an event-first UI and 
 |---|---|---|
 | `/` | `src/pages/index.astro` | Launch event overview, GABS 2026 programme, bilateral benefits, services, and AI ecosystem showcase |
 | `/get-involved` | `src/pages/get-involved.astro` | Registration form with interest selection and event participation details |
+| `/blog` | `src/pages/blog.astro` | Blog landing page for AI Hub Ghana articles and updates |
 
 ---
 
@@ -34,7 +35,8 @@ src/
 │   └── BaseLayout.astro          # Shared shell: <head>, nav, footer, global scripts
 ├── pages/
 │   ├── index.astro               # Launch & Showcase landing page (/)
-│   └── get-involved.astro        # Registration & participation page (/get-involved)
+│   ├── get-involved.astro        # Registration & participation page (/get-involved)
+│   └── blog.astro                # Blog landing page (/blog)
 ├── components/
 │   ├── common/
 │   │   ├── Footer.astro          # Dual-variant footer (home vs participation)
