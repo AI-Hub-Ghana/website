@@ -1,13 +1,13 @@
 ---
 // Footer — V2: Light footer for home, minimal for get-involved
 interface Props {
-  currentPage?: 'home' | 'get-involved' | 'not-found';
+  currentPage?: 'home' | 'get-involved' | 'blog' | 'not-found';
 }
 
 const { currentPage = 'home' } = Astro.props;
 const isHome = currentPage === 'home';
 const logoHref = isHome ? '#main' : '/';
-const privacyHref = currentPage === 'not-found' ? '/get-involved#privacy' : '#privacy';
+const privacyHref = currentPage === 'get-involved' ? '#privacy' : '/get-involved#privacy';
 ---
 
 {isHome && (
